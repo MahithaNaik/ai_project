@@ -1,4 +1,5 @@
-# AI Document Q&A System
+AI Document Q&A System
+
 An interactive Streamlit application for asking questions and retrieving answers from documents.
 
 ## Repository Structure
@@ -14,4 +15,4 @@ An interactive Streamlit application for asking questions and retrieving answers
 1. **Clone the repository**
    ```bash
    git clone [https://github.com/MahithaNaik/ai_project.git](https://github.com/MahithaNaik/ai_project.git)
-   cd ai_project
+   cd ai_project# 
